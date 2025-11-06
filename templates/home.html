@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BBC Headlines</title>
+</head>
+<body>
+    <h1>BBC Latest Headlines</h1>
+    <ul>
+        {% for h in headlines %}
+        <li>{{ h.text }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
